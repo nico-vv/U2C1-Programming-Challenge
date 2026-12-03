@@ -1,29 +1,44 @@
 public class Solution {
-    /**
-     * DO NOT MODIFY THE METHOD NAME OR THE PARAMETERS
-     * PLEASE REFER TO THE PROBLEMS.MD FILE FOR QUESTION DETAILS
-     **/
 
     public Solution() {}
 
     public String everyOtherChar(String str) {
-        //implement code here
-        return "";
+        String result="";
+        for (int i=0; i<str.length(); i=i+2)
+            if (str.charAt(i)!=' ')
+                result+=str.substring(i,i+1);
+        return result;
     }
 
     public int halvingSteps(int num) {
-        //implement code here
-        return 0;
+        if (num<=1)
+            return 0;
+        int n=1;
+        while (num/2>1) {
+            num/=2;
+            n++;
+        }
+        return n;
     }
 
     public double factorial(int num) {
-        //implement code here
-        return 0;
+        if (num==0)
+            return 1;
+        double result=1;
+        for (int n=1; n<=num; n++)
+            result*=n;
+        return result;
     }
 
     public String rightTriangle(int rows, String symbol) {
-        //implement code here
-        return "";
+        String result="";
+        for (int r=1; r<=rows; r++){
+            for (int c=1; c<=r; c++){
+                result+=symbol;
+            }
+            result+="\n";
+        }
+        return result;
     }
 
 }
